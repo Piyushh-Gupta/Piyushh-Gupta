@@ -77,13 +77,6 @@
 
 </div>
 
-
-## 📈 Contribution Graph
-
-[![Piyush's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Piyushh-Gupta&theme=tokyo-night)](https://github.com/Piyushh-Gupta)
-
----
-
 ## 🔥 GitHub Streak
 
 <p align="center">
